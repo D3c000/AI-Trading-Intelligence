@@ -1238,6 +1238,10 @@
     {
       "time": "2026-12-26T18:55:29.129728+00:00",
       "equity": 48.448120856844255
+    },
+    {
+      "time": "2026-12-26T22:50:11.794470+00:00",
+      "equity": 48.448120856844255
     }
   ],
   "day": "2026-12-26",
@@ -1245,12 +1249,12 @@
   "halted": false,
   "daily_halt": false,
   "marks": {
-    "BTC-USD": 49592.0,
-    "ETH-USD": 1581.02001953125,
-    "SOL-USD": 60.310001373291016,
-    "XRP-USD": 0.8080000281333923,
-    "DOGE-USD": 0.049309998750686646,
-    "AVAX-USD": 5.755000114440918,
+    "BTC-USD": 49200.01171875,
+    "ETH-USD": 1573.989990234375,
+    "SOL-USD": 59.88999938964844,
+    "XRP-USD": 0.8026999831199646,
+    "DOGE-USD": 0.04878000169992447,
+    "AVAX-USD": 5.736999988555908,
     "NVDA": 141.8300018310547,
     "TSLA": 393.3699951171875,
     "AAPL": 345.739990234375,
@@ -1259,7 +1263,7 @@
     "MSFT": 466.80999755859375
   },
   "equity": 48.448120856844255,
-  "updated": "2026-12-26T18:55:29.129728+00:00",
+  "updated": "2026-12-26T22:50:11.794470+00:00",
   "signals": [
     {
       "symbol": "NVDA",
@@ -1485,127 +1489,16 @@
     },
     {
       "symbol": "BTC-USD",
-      "price": 49592.0,
-      "timestamp": "2026-12-26T18:00:00+00:00",
+      "price": 49200.01171875,
+      "timestamp": "2026-12-26T22:00:00+00:00",
       "agents": {
         "Technical": {
-          "vote": 0,
-          "detail": "10/40 bar averages: 49288.20/49523.78"
+          "vote": -1,
+          "detail": "10/40 bar averages: 49354.68/49503.63"
         },
         "Momentum": {
           "vote": 0,
-          "detail": "11-bar return 0.81%"
-        },
-        "Quant": {
-          "vote": 0,
-          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
-        },
-        "Risk": {
-          "vote": 0,
-          "detail": "Hourly volatility 0.45%",
-          "pass": true
-        },
-        "Execution": {
-          "vote": 0,
-          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
-          "pass": true
-        },
-        "News": {
-          "vote": 0,
-          "detail": "No verified news feed configured; abstains"
-        }
-      },
-      "score": 0,
-      "fresh": true,
-      "eligible": true,
-      "decision": "HOLD"
-    },
-    {
-      "symbol": "ETH-USD",
-      "price": 1581.02001953125,
-      "timestamp": "2026-12-26T18:00:00+00:00",
-      "agents": {
-        "Technical": {
-          "vote": 0,
-          "detail": "10/40 bar averages: 1573.60/1577.24"
-        },
-        "Momentum": {
-          "vote": 0,
-          "detail": "11-bar return 0.93%"
-        },
-        "Quant": {
-          "vote": 0,
-          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
-        },
-        "Risk": {
-          "vote": 0,
-          "detail": "Hourly volatility 0.49%",
-          "pass": true
-        },
-        "Execution": {
-          "vote": 0,
-          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
-          "pass": true
-        },
-        "News": {
-          "vote": 0,
-          "detail": "No verified news feed configured; abstains"
-        }
-      },
-      "score": 0,
-      "fresh": true,
-      "eligible": true,
-      "decision": "HOLD"
-    },
-    {
-      "symbol": "SOL-USD",
-      "price": 60.310001373291016,
-      "timestamp": "2026-12-26T18:00:00+00:00",
-      "agents": {
-        "Technical": {
-          "vote": 0,
-          "detail": "10/40 bar averages: 60.05/60.85"
-        },
-        "Momentum": {
-          "vote": 0,
-          "detail": "11-bar return 0.73%"
-        },
-        "Quant": {
-          "vote": 0,
-          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
-        },
-        "Risk": {
-          "vote": 0,
-          "detail": "Hourly volatility 0.43%",
-          "pass": true
-        },
-        "Execution": {
-          "vote": 0,
-          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
-          "pass": true
-        },
-        "News": {
-          "vote": 0,
-          "detail": "No verified news feed configured; abstains"
-        }
-      },
-      "score": 0,
-      "fresh": true,
-      "eligible": true,
-      "decision": "HOLD"
-    },
-    {
-      "symbol": "XRP-USD",
-      "price": 0.8080000281333923,
-      "timestamp": "2026-12-26T18:00:00+00:00",
-      "agents": {
-        "Technical": {
-          "vote": 0,
-          "detail": "10/40 bar averages: 0.80/0.81"
-        },
-        "Momentum": {
-          "vote": 0,
-          "detail": "11-bar return 0.42%"
+          "detail": "11-bar return -0.08%"
         },
         "Quant": {
           "vote": 0,
@@ -1626,23 +1519,23 @@
           "detail": "No verified news feed configured; abstains"
         }
       },
-      "score": 0,
+      "score": -1,
       "fresh": true,
       "eligible": true,
       "decision": "HOLD"
     },
     {
-      "symbol": "DOGE-USD",
-      "price": 0.049309998750686646,
-      "timestamp": "2026-12-26T18:00:00+00:00",
+      "symbol": "ETH-USD",
+      "price": 1573.989990234375,
+      "timestamp": "2026-12-26T22:00:00+00:00",
       "agents": {
         "Technical": {
-          "vote": 0,
-          "detail": "10/40 bar averages: 0.05/0.05"
+          "vote": -1,
+          "detail": "10/40 bar averages: 1576.45/1578.05"
         },
         "Momentum": {
           "vote": 0,
-          "detail": "11-bar return 0.06%"
+          "detail": "11-bar return 0.12%"
         },
         "Quant": {
           "vote": 0,
@@ -1650,7 +1543,7 @@
         },
         "Risk": {
           "vote": 0,
-          "detail": "Hourly volatility 0.45%",
+          "detail": "Hourly volatility 0.48%",
           "pass": true
         },
         "Execution": {
@@ -1663,23 +1556,134 @@
           "detail": "No verified news feed configured; abstains"
         }
       },
-      "score": 0,
+      "score": -1,
+      "fresh": true,
+      "eligible": true,
+      "decision": "HOLD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "price": 59.88999938964844,
+      "timestamp": "2026-12-26T22:00:00+00:00",
+      "agents": {
+        "Technical": {
+          "vote": -1,
+          "detail": "10/40 bar averages: 60.10/60.70"
+        },
+        "Momentum": {
+          "vote": 0,
+          "detail": "11-bar return -0.12%"
+        },
+        "Quant": {
+          "vote": 0,
+          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
+        },
+        "Risk": {
+          "vote": 0,
+          "detail": "Hourly volatility 0.42%",
+          "pass": true
+        },
+        "Execution": {
+          "vote": 0,
+          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
+          "pass": true
+        },
+        "News": {
+          "vote": 0,
+          "detail": "No verified news feed configured; abstains"
+        }
+      },
+      "score": -1,
+      "fresh": true,
+      "eligible": true,
+      "decision": "HOLD"
+    },
+    {
+      "symbol": "XRP-USD",
+      "price": 0.8026999831199646,
+      "timestamp": "2026-12-26T22:00:00+00:00",
+      "agents": {
+        "Technical": {
+          "vote": -1,
+          "detail": "10/40 bar averages: 0.80/0.81"
+        },
+        "Momentum": {
+          "vote": 0,
+          "detail": "11-bar return -0.09%"
+        },
+        "Quant": {
+          "vote": 0,
+          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
+        },
+        "Risk": {
+          "vote": 0,
+          "detail": "Hourly volatility 0.43%",
+          "pass": true
+        },
+        "Execution": {
+          "vote": 0,
+          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
+          "pass": true
+        },
+        "News": {
+          "vote": 0,
+          "detail": "No verified news feed configured; abstains"
+        }
+      },
+      "score": -1,
+      "fresh": true,
+      "eligible": true,
+      "decision": "HOLD"
+    },
+    {
+      "symbol": "DOGE-USD",
+      "price": 0.04878000169992447,
+      "timestamp": "2026-12-26T22:00:00+00:00",
+      "agents": {
+        "Technical": {
+          "vote": -1,
+          "detail": "10/40 bar averages: 0.05/0.05"
+        },
+        "Momentum": {
+          "vote": 0,
+          "detail": "11-bar return -0.79%"
+        },
+        "Quant": {
+          "vote": 0,
+          "detail": "Momentum relative to recent volatility; heuristic, not a calibrated probability"
+        },
+        "Risk": {
+          "vote": 0,
+          "detail": "Hourly volatility 0.43%",
+          "pass": true
+        },
+        "Execution": {
+          "vote": 0,
+          "detail": "Recent indicative bar; assumed 0.5% fee/slippage each side",
+          "pass": true
+        },
+        "News": {
+          "vote": 0,
+          "detail": "No verified news feed configured; abstains"
+        }
+      },
+      "score": -1,
       "fresh": true,
       "eligible": true,
       "decision": "HOLD"
     },
     {
       "symbol": "AVAX-USD",
-      "price": 5.755000114440918,
-      "timestamp": "2026-12-26T18:00:00+00:00",
+      "price": 5.736999988555908,
+      "timestamp": "2026-12-26T22:00:00+00:00",
       "agents": {
         "Technical": {
           "vote": 0,
-          "detail": "10/40 bar averages: 5.72/5.86"
+          "detail": "10/40 bar averages: 5.73/5.84"
         },
         "Momentum": {
           "vote": 0,
-          "detail": "11-bar return -0.17%"
+          "detail": "11-bar return 0.26%"
         },
         "Quant": {
           "vote": 0,
